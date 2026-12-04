@@ -1,6 +1,8 @@
 Intro: 
 This section of python notebooks is used to compile all of the temperature data extracted from Google Earth Engine (GEE) with scripts from Ellis et al. (1). 
-This was completed for the same initial set of dams used in this work. However, additional runs were completed to extend the time period for Landsat 8 and to include Landsat 9. My data was stored in several locations and needed to be combined into a single dataframe (Step 1). If the GEE outputs are all located in the same folder this script could be simplified. In the CSVs_Data folder, I have included the output CSV file generated for all of my temperature changes used to train the ML models -- "Avg_Profile_Changes_Final.csv"
+This was completed for the same initial set of dams used in this work. However, additional runs were completed to extend the time period for Landsat 8 and to include Landsat 9. 
+My data was stored in several locations and needed to be combined into a single dataframe (Step 1). If the GEE outputs are all located in the same folder this script could be simplified. 
+In the CSVs_Data folder, I have included the output CSV file generated for all of my temperature changes used to train the ML models -- "Avg_Profile_Changes_Final.csv"
 ________________________________________________________________________________________________________________________________________________
 
 Step 1: Code used to pull in extracted river profiles, filter, clean, and combine them into a single dataframe
