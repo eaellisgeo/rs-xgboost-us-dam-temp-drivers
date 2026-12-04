@@ -56,5 +56,6 @@ Citations & Data locations:
 (1) To locate the IDs of the stream lines I needed from GeoGlows, I downloaded data (from: https://www.geoglows.org/pages/data) via the AWS link. 
 I downloaded the stream gpkgs from here: http://geoglows-v2.s3-website-us-west-2.amazonaws.com/ (hydrography > vpu > streams_)
 
-(2)  Kratzert, F., Nearing, G., Addor, N., Erickson, T., Gauch, M., Gilon, O., et al. (2023). Caravan - A global community dataset for large-sample hydrology. Scientific Data, 10(1), 61. https://doi.org/10.1038/s41597-023-01975-w
+(2)  Kratzert, F., Nearing, G., Addor, N., Erickson, T., Gauch, M., Gilon, O., et al. (2023). Caravan - A global community dataset for large-sample hydrology. 
+Scientific Data, 10(1), 61. https://doi.org/10.1038/s41597-023-01975-w
 GitHub: https://github.com/kratzert/Caravan/tree/main/code
