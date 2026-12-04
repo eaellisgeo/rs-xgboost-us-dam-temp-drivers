@@ -1,6 +1,6 @@
 Intro: 
 This code is used to: Train the ML Models, Accuracy Assessment, SHAP analysis, Analyze the importance values created by the ML models, and create the base graphics.
-________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________________
 Folder: 1_XGBoost_Training_Graphics -- File contents: README, system requirements, scripts
 
 Machine learning methods and scripts were designed/adapted by Chao Wang. 
@@ -17,15 +17,16 @@ Machine learning methods and scripts were designed/adapted by Chao Wang.
 Inputs: "Temp_Change_Attributes_All.csv"
 
 Outputs: XGBoost models, accuracy information, importance values/attribution, SHAP dependence -- base figures
-________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________________
 
 File: 2_Other_Analysis_Graphics.ipynb
 
-Inputs: "Final_Dam_List.csv" (from Prepare_ML_Data_Tables_for_ML); "Study_Dams.shp";  "NA_SWORD_reach_v16_gt100.shp"; "Obstructed_Nodes_Base_Clean.shp"; "CONUS_Boundaries.shp"; "Temp_Change_Attributes_All.csv" (from Prepare_ML_Data_Tables_for_ML); 
+Inputs: "Final_Dam_List.csv" (from Prepare_ML_Data_Tables_for_ML); "Study_Dams.shp";  "NA_SWORD_reach_v16_gt100.shp"; "Obstructed_Nodes_Base_Clean.shp"; 
+"CONUS_Boundaries.shp"; "Temp_Change_Attributes_All.csv" (from Prepare_ML_Data_Tables_for_ML); 
 
 Outputs: "StudyArea.png"; "Seasonal_Temp_Diffs.pdf"
 
-________________________________________________________________________________________________________________________________________________
+____________________________________________________________________________________________________________________________________________________________________________
 
 Notes:
 This code creates the elements for each graphic in the manuscript. The graphics found in the manuscript have been combined and edited in Adobe Illustrator to create final images.  
